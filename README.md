@@ -81,6 +81,8 @@ For research collaboration, commercial enquiries, pilot programmes, or discussio
 
 ---
 
-© 2026 Aetomic LLC (Singapore). All rights reserved.
+© 2026 AETOMIC LLC.
 
-Unless explicitly stated otherwise within an individual publication, materials in this repository are provided for informational and research purposes. Publication in this repository does not constitute permission to reproduce, modify, redistribute, or commercially exploit Aetomic intellectual property.
+Aetomic-owned materials in this repository are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), unless a specific third-party notice or separate licence applies. This is a source-available licence, not an OSI-approved open-source licence. Previously granted rights and third-party terms remain unaffected.
+
+See the [Aetomic Public Repository Licensing Policy](PUBLIC-LICENSING-POLICY.md).

@@ -498,4 +498,4 @@ Our objective is to help organisations understand what is happening, determine w
 
 ---
 
-© 2026 Aetomic LLC (Singapore). All rights reserved.
+© 2026 AETOMIC LLC. Licensed under [MITNC-1.0](../LICENSE) for Aetomic-owned material; third-party rights remain unaffected.
