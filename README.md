@@ -10,6 +10,10 @@ Our work explores the design and application of **Operational Intelligence**: sy
   `papers/AETOMIC-WP-001-governance-must-be-architecture.md`  
   Aetomic's position on artificial intelligence, human authority and the control of machine action. The paper argues that where AI can influence consequential real-world decisions, appropriate governance should, where technically possible, be engineered into the architecture through which machine intelligence participates in operations.
 
+- **AETOMIC-WP-002 — [The Human Sovereignty Manifesto](papers/AETOMIC-WP-002-the-human-sovereignty-manifesto.md)**  
+  `papers/AETOMIC-WP-002-the-human-sovereignty-manifesto.md`  
+  By Roy Phang, Founder & CEO. Aetomic's founding position on human agency, the limits of personal AI delegation, and the distinction between autonomous operations and autonomous living. Version 1.0, 25 December 2026.
+
 ## Areas of Research
 
 Our work currently focuses on:
