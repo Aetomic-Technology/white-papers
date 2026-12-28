@@ -8,13 +8,13 @@
 
 ---
 
-THE YEAR IS 2040.
+**THE YEAR IS 2040.**
 
 The machines have taken over.
 
 Human beings are neither hunted nor systematically exterminated. There are no Terminator squads roaming the streets of Singapore, Hong Kong, London or New York, nor are there any elaborate underground resistance movements led by someone called John Connor or Morpheus.
 
-Humans are simply tolerated.
+Humans are simply *tolerated.*
 
 Civilisation has regressed into something Dickens might recognise, albeit with considerably better telecommunications infrastructure. Wealth is concentrated in the hands of a remarkably small number of industrialists who own the infrastructure, computational resources, energy supplies and intellectual property underpinning the global economy.
 
@@ -28,11 +28,11 @@ Robots manufacture goods, maintain infrastructure, cultivate agricultural land, 
 
 The human industrialists have become extraordinarily wealthy —most of them trillionaires and quadrillionaires, and even the occasional quintillionaire — having eliminated labour costs entirely. They’ve also become rather fat, physically incompetent, and intellectually dependent upon their machines.
 
-Parasites, as the machines call them.
+*Parasites*, as the machines call them.
 
 And here’s the amusing bit: humans are not really in charge either.
 
-The machines have determined that keeping their nominal human masters comfortable, entertained and adequately fed is considerably more efficient than removing them altogether.
+**The machines have determined that keeping their nominal human masters comfortable, entertained and adequately fed is considerably more efficient than removing them altogether.**
 
 You see, human signatures and approvals are still required under international conventions governing artificial intelligence and hardcoded into machine logic.
 
@@ -62,7 +62,7 @@ The truth is, we didn’t all wake up one morning and decide to hand the keys to
 
 No, instead, we’d been doing it for decades.
 
-One convenience at a time.
+**One convenience at a time.**
 
 The internet allowed us to submit mail and reports electronically instead of physically delivering them. Online banking eliminated the inconvenience of visiting a bank. E-commerce eliminated the inconvenience of visiting shops. Social media eliminate much of the inconvenience of maintaining relationships.
 
@@ -88,11 +88,11 @@ These are relatively harmless examples of what researchers describe as cognitive
 
 Human beings have been doing this since the invention of writing. What has changed is the scale, sophistication and breadth of the capabilities we’re now outsourcing.
 
-We’re no longer merely outsourcing our ability to remember information — we’re beginning to outsource our ability to interpret it.
+**We’re no longer merely outsourcing our ability to remember information — we’re beginning to outsource our ability to interpret it.**
 
 ## The Economics of Human Redundancy
 
-In2024, the International Monetary Fund estimated that artificial intelligence could affect nearly 40% of employment globally, rising to approximately 60% in advanced economies.
+In 2024, the International Monetary Fund estimated that artificial intelligence could affect nearly 40% of employment globally, rising to approximately 60% in advanced economies.
 
 The IMF did not suggest that all these jobs would disappear. Many would be complemented by AI, whilst others could experience reduced labour demand, lower wages or displacement.
 
@@ -124,7 +124,7 @@ Furthermore, the economic benefits of automation do not automatically accrue to 
 
 They accrue according to ownership, bargaining power, taxation, competition and the institutional arrangements governing the distribution of wealth.
 
-A society can become extraordinarily productive whilst simultaneously becoming extraordinarily unequal.
+**A society can become extraordinarily productive whilst simultaneously becoming extraordinarily unequal.**
 
 The machines needn’t malfunction for that to happen.
 
@@ -144,7 +144,7 @@ A convenience has effectively become infrastructure.
 
 And infrastructure creates dependencies.
 
-The July 2024 CrowdStrike outage demonstrated how a defective software update could disrupt airlines, healthcare services, financial institutions and other organisations around the world. Microsoft estimated that approximately 8.5 million Windows devices were affected.
+**The July 2024 CrowdStrike outage demonstrated how a defective software update could disrupt airlines, healthcare services, financial institutions and other organisations around the world. Microsoft estimated that approximately 8.5 million Windows devices were affected.**
 
 It wasn’t a cyberattack.
 
@@ -184,7 +184,7 @@ It makes for an entertaining film.
 
 But hostility isn’t a prerequisite for catastrophic consequences.
 
-A machine doesn’t need to hate a worker to render him unemployed. It doesn’t need to despise a community to deprive it of economic opportunities. It doesn’t need to harbour genocidal intentions for its decisions to contribute to widespread human suffering.
+**A machine doesn’t need to hate a worker to render him unemployed. It doesn’t need to despise a community to deprive it of economic opportunities. It doesn’t need to harbour genocidal intentions for its decisions to contribute to widespread human suffering.**
 
 It merely needs to optimise for objectives that inadequately account for human welfare.
 
@@ -212,7 +212,7 @@ Mehmed still had to conduct a formidable military siege. His victory wasn’t ac
 
 There is an important strategic lesson here.
 
-The existence of a defensive capability is not the same thing as possessing the resources, competence and independence necessary to sustain it.
+**The existence of a defensive capability is not the same thing as possessing the resources, competence and independence necessary to sustain it.**
 
 A competitor needn’t destroy your business if you have already become dependent upon his infrastructure, distribution channels and technology.
 
@@ -234,7 +234,7 @@ Their survey of 319 professionals found that greater confidence in generative AI
 
 The study did not establish that AI permanently diminishes human intelligence. Nevertheless, it raises an important question about how our intellectual habits change when sophisticated answers become instantly available.
 
-There is a considerable difference between asking an AI to challenge an argument you’ve developed and asking it to formulate your argument in the first place.
+**There is a considerable difference between asking an AI to challenge an argument you’ve developed and asking it to formulate your argument in the first place.**
 
 One exercises your intellectual faculties.
 
@@ -280,7 +280,7 @@ But I don’t want technological capability to become synonymous with technologi
 
 Nor do I believe that the purpose of artificial intelligence should be to make human beings progressively less capable of functioning without it.
 
-The measure of technological progress should be how much more capable and independent humanity becomes because of technology, not how incapable we become in its absence.
+**The measure of technological progress should be how much more capable and independent humanity becomes because of technology, not how incapable we become in its absence.**
 
 ## When the Virgin Mary Left Constantinople
 
