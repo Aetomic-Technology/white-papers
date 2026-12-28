@@ -14,6 +14,10 @@ Our work explores the design and application of **Operational Intelligence**: sy
   `papers/AETOMIC-WP-002-the-human-sovereignty-manifesto.md`  
   By Roy Phang, Founder & CEO. Aetomic's founding position on human agency, the limits of personal AI delegation, and the distinction between autonomous operations and autonomous living. Version 1.0, 25 December 2026.
 
+- **AETOMIC-WP-003 — [Humanity Gave Up Its Freedom One Convenience at a Time](papers/AETOMIC-WP-003-humanity-gave-up-its-freedom.md)**  
+  `papers/AETOMIC-WP-003-humanity-gave-up-its-freedom.md`  
+  Founder's Manifesto by Roy Phang, Founder & CEO. An essay on operational autonomy, human sovereignty, technological dependency and the preservation of human agency. Version 1.0, 28 December 2026.
+
 ## Areas of Research
 
 Our work currently focuses on:
