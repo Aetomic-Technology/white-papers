@@ -41,6 +41,10 @@ Where appropriate, papers may also document concepts, architectures, experiments
   `research/lightbringer-constitutional-baseline/`  
   A reproducible experiment intended to preserve Lightbringer's raw constitutional reasoning output before integration with a frontier reasoning model. The package includes the fixed question, source doctrine, staged deliberation runner, cryptographic provenance and an immutable run archive.
 
+## Research Progress
+
+- **[1 January 2027 — AEGIS–Lightbringer integration and Fugue Logic](research/operational-intelligence-progress/2027-01-01.md)** — structured intelligence exchange, staged operational assessment, early Fugue architecture evidence and remaining validation milestones.
+
 ## Our Approach
 
 Aetomic approaches technology from an operational perspective.
